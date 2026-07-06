@@ -71,7 +71,7 @@ readings, and track reading progress locally.
 
 My personal Bible reading workflow has changed. For longer reading, I now prefer
 accessible browser-based tools that provide legal access to modern copyrighted
-translations such as the CSB.
+translations such as the Christian Standard Bible (CSB).
 
 The code remains available for anyone who wants to study it, fork it, adapt it,
 or continue development.
@@ -220,8 +220,9 @@ This repository is intended to distribute tooling only.
 
 ## Request Support
 
-If a specific Bible plan from World Bible Plans is not working with this tool, I
-would like to help.
+If a specific Bible plan from WorldBiblePlans is not working with this tool,
+you can open an issue for best-effort help (responses may be slow since the
+project is archived).
 
 Because I use a screen reader, please provide information as **plain text** or
 **Markdown**. Please do not send screenshots of the error or the plan.
